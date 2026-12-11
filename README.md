@@ -59,7 +59,7 @@ LIMIT 10
 - The highest is the **Associate Director, Data Insights** role at **AT&T (~$255.8K)**, followed by a **Data Analyst, Marketing** role at **Pinterest (~$232K)** and a data analyst role at **UCLA Health (~$217K)**.
 - Titles vary widely, from Data Analyst to Principal Data Analyst to Director, so the highest pay comes with seniority as much as with the analyst label.
 
-![Top-paying data analyst jobs](assets/q1_top_paying_jobs.png)
+![Top-paying data analyst jobs](project_sql/assets/q1_top_paying_jobs.png)
 
 ### 2. Skills for Top-Paying Jobs
 
@@ -197,7 +197,7 @@ LIMIT 15
 - **SVN ($400K) is an outlier.** It is a legacy tool and the figure most likely comes from very few postings, so I did not read much into it.
 - SQL does not appear here, which fits it being a requirement for almost every job rather than something that raises pay.
 
-![Top-paying skills](assets/q4_top_paying_skills.png)
+![Top-paying skills](project_sql/assets/q4_top_paying_skills.png)
 
 ### 5. Most Optimal Skills to Learn
 
@@ -274,7 +274,7 @@ LIMIT 25
 - **Small samples need caution.** Confluence has only 11 postings, so its high average is less reliable than Snowflake's or Azure's.
 - The counts here are much lower than in Query 3 because this query only covers postings that list a salary.
 
-![Most optimal skills](assets/q5_optimal_skills.png)
+![Most optimal skills](project_sql/assets/q5_optimal_skills.png)
 
 ## What I Learned
 
