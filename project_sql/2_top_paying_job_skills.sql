@@ -43,7 +43,7 @@ Python appears in 7 (88%).
 Tableau appears in 6 (75%).
 R appears in 4 (50%).
 Excel, Pandas and Snowflake each appear in 3.
-Everything else appears in only 1 or 2 jobs.
+Everything else appears in only 1 or 2 jobs. 
 
 [
   {
